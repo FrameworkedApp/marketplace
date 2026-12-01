@@ -63,6 +63,8 @@ The listing follows the `stable` branch of the LaunchPad repository. That branch
 
 Strategic growth workflows for your company, wired in as Claude Code agents and skills. One slash command per workflow produces a structured artifact you can immediately act on, edit, or hand to your team. No methodology lookups, no framework reading, no manual translation: the toolkit operationalizes the work.
 
+The listing follows the `stable` branch of the Growth Toolkit repository. That branch moves forward to each release only after the release checks pass, so you always install the latest verified release.
+
 **What it covers, every stage of growing a company:**
 
 - **Customer discovery**: interview guides that surface real problems without leading the conversation
@@ -87,6 +89,8 @@ To request access, open an issue using the [Request Growth Toolkit access](https
 ### Studio Toolkit (paid)
 
 The Frameworked toolbox of asset-making tools, wired in as Claude Code commands backed by skills and agents. The Growth, Content, Marketing and Scale toolkits decide; Studio Toolkit makes the assets those decisions need, and every tool also runs on its own. Outputs follow your brand.
+
+The listing follows the `stable` branch of the Studio Toolkit repository. That branch moves forward to each release only after the release checks pass, so you always install the latest verified release.
 
 **Released:**
 
