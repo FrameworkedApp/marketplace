@@ -94,11 +94,15 @@ The listing follows the `stable` branch of the Studio Toolkit repository. That b
 
 **Released:**
 
-- **Image** (`/studio-image`): generate and edit images with the Nano Banana engine (Google Gemini image models). Cheap drafts, one high-quality final, chat refinement and Google Search grounding. Conversational by default; `--auto` drafts from a brief and checks the results; `--review` checks an existing image against its brief.
+- **Image** (`/studio-image`): generate and edit images with the Nano Banana engine (Google Gemini image models). Cheap drafts, one high-quality final, chat refinement and Google Search grounding.
+- **Charts and infographics** (`/studio-diagram`): turn data into a shareable infographic in the poster style. You get an editable SVG master, a low-resolution proof to approve, then a PNG at screen or 300 DPI print size. Calls the Image tool for pictorial parts.
+- **Logo** (`/studio-logo`): make the icon that is the logo itself, in one of seven styles, with lettering in it or without. One round of sketches with GPT Image 2.6 Sunburst beside a search of existing marks, your finish in Claude Design, a lookalike audit and an identity record.
 
-**Next:** charts and infographics, then logo and identity, design system and product demo. Video, audio and deck follow as needs arise.
+Every tool is conversational by default; `--auto` works from a brief and checks the results; `--review` checks an existing asset against its brief.
 
-**Requirements:** Python 3 with the packages and API keys each tool needs. Run `/studio-setup-check` after install; it lists anything missing. The Image tool needs a `GEMINI_API_KEY` in your environment.
+**Next:** Brand, then Product demo. Video, Audio and Deck follow as needs arise.
+
+**Requirements:** Image needs Python 3.10 or newer with `google-genai` and `Pillow`, and a `GEMINI_API_KEY`. Charts and infographics needs Node 20 or newer and Playwright with its Chromium. Logo needs Node and Playwright as Charts and infographics does, Python 3.10 or newer, and an `OPENAI_API_KEY` (or `FAL_KEY` with `--engine fal`). Keys go in a key file that `STUDIO_TOOLKIT_KEY_FILE` names, or in your environment. Run `/studio-setup-check` after install; it lists anything missing and how to fix it.
 
 **Access:** This is a paid plugin. The source lives in the private `FrameworkedApp/studio-toolkit` repository. To request access, open an issue in [FrameworkedApp/marketplace](https://github.com/FrameworkedApp/marketplace/issues) naming Studio Toolkit and your GitHub username. Until access is granted, the install fails on the GitHub auth check.
 
