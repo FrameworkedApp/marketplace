@@ -24,14 +24,14 @@
       "name": "growth-toolkit",
       "description": "Strategic growth workflows wired in as agents and skills. One slash command produces what you need at each stage of growing your company (customer discovery, positioning, sales pitch, offer, lead gen, pricing, copy, content, funnel, acquisition, retention, launch), from discovery through exit. Paid plugin: request access via the GitHub issue template at FrameworkedApp/marketplace.",
       "category": "marketing",
-      "source": { "source": "github", "repo": "FrameworkedApp/growth-toolkit" },
+      "source": { "source": "github", "repo": "FrameworkedApp/growth-toolkit", "ref": "stable" },
       "homepage": "https://github.com/FrameworkedApp/marketplace#growth-toolkit-paid"
     },
     {
       "name": "studio-toolkit",
-      "description": "Asset-making tools for founders and creators, as Claude Code commands backed by skills and agents. Released today: the Image tool (/studio-image), which generates and edits images with the Nano Banana engine (Google Gemini image models), with cheap drafts, a high-quality final, chat refinement and search grounding. Charts and infographics, logo and identity, design system and product demo tools follow. Paid plugin: request access via a GitHub issue at FrameworkedApp/marketplace.",
+      "description": "Asset-making tools for founders and creators, as Claude Code commands backed by skills and agents. Released today: Image (/studio-image), which generates and edits images with the Nano Banana engine (Google Gemini image models); Charts and infographics (/studio-diagram), which turns data into an infographic with an editable SVG master; and Logo (/studio-logo), which sketches icon options beside a search of existing marks and audits the finished icon for lookalikes. Brand and product demo tools follow. Paid plugin: request access via a GitHub issue at FrameworkedApp/marketplace.",
       "category": "design",
-      "source": { "source": "github", "repo": "FrameworkedApp/studio-toolkit" },
+      "source": { "source": "github", "repo": "FrameworkedApp/studio-toolkit", "ref": "stable" },
       "homepage": "https://github.com/FrameworkedApp/marketplace#studio-toolkit-paid"
     }
   ]
